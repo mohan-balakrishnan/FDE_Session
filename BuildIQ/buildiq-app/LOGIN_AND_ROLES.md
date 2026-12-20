@@ -56,7 +56,7 @@ The panel has these sections:
 - **Subscribers:** newsletter list. Admins can suppress an address but cannot opt anyone in.
 - **Reviews.**
 - **Activity:** a log of what admins did.
-- **AI models:** the AI model catalog. Models start inactive until tested and activated.
+- **AI models:** starts empty. Add a model here only if you have an API key for it.
 
 Listings and accounts are archived, not permanently deleted.
 

@@ -1,5 +1,5 @@
 // Demo data for local development: users, listings, appointments, leads,
-// subscribers, activity log and the NVIDIA model catalog.
+// subscribers. Activity log and AI models start empty.
 // Safe by design: refuses to run unless the target database name ends in
 // "_local" or "_demo", and does nothing if demo data already exists.
 //   node scripts/seedDemoData.js
@@ -100,8 +100,6 @@ try {
   const { default: Appointment } = await import('../models/appointmentModel.js');
   const { default: Form } = await import('../models/formModel.js');
   const { default: News } = await import('../models/newsModel.js');
-  const { default: AdminActivityLog } = await import('../models/adminActivityLogModel.js');
-  const { default: AIModel } = await import('../models/aiModelModel.js');
 
   if (await User.exists({ email: new RegExp(`${DEMO_DOMAIN.replace('.', '\\.')}$`) })) {
     console.log(`Demo data already present in "${dbName}". Nothing to do.`);
@@ -178,26 +176,7 @@ try {
       { email: 'former.reader@example.com', status: 'unsubscribed', consentVersion: 1, confirmedAt: daysAgo(40), unsubscribedAt: daysAgo(6), consentSource: 'footer' },
     ]);
 
-    // ── Admin activity log ───────────────────────────────────────────────
-    const admin = process.env.ADMIN_EMAIL || 'admin@buildiq.com';
-    const log = (action, targetType, target, targetName, ago) => ({ adminEmail: admin, action, targetType, targetId: target?._id, targetName, ipAddress: '127.0.0.1', userAgent: 'seed-script', createdAt: daysAgo(ago), updatedAt: daysAgo(ago) });
-    await AdminActivityLog.collection.insertMany([
-      log('Created property', 'property', P[0], P[0].title, 20),
-      log('Created property', 'property', P[1], P[1].title, 19),
-      log('Approved listing', 'property', P[2], P[2].title, 12),
-      log('Rejected listing', 'property', P[13], P[13].title, 5),
-      log('Confirmed appointment', 'appointment', null, 'Skyline 3BHK Apartment in Malviya Nagar', 2),
-      log('Marked property sold', 'property', P[9], P[9].title, 1),
-    ]);
-    console.log(`Seeded demo users (password Demo@12345), ${props.length} properties, 7 appointments, 4 leads, 5 subscribers, 6 activity entries.`);
-  }
-
-  if (await AIModel.exists({})) {
-    console.log('AI model catalog already has entries; leaving it as is.');
-  } else {
-    const { seedDefaultModels } = await import('../controller/aiModelController.js');
-    await seedDefaultModels();
-    console.log('Seeded default NVIDIA model catalog (inactive until tested and activated in admin).');
+    console.log(`Seeded demo users (password Demo@12345), ${props.length} properties, 7 appointments, 4 leads, 5 subscribers.`);
   }
 } catch (error) {
   console.error('Demo seed failed:', error.message);
