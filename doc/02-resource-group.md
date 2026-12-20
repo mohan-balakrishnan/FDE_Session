@@ -10,7 +10,7 @@
 2. Click **Create**.
 3. **Basics** tab:
    - **Subscription:** the one you verified in guide 1.
-   - **Resource group:** `rg-<yourname>-lab` (for example `rg-demo-lab`).
+   - **Resource group:** `rg-<you>-lab` (for example `rg-demo-lab`).
    - **Region:** the region your trainer announced (the slides use **Central India**).
 4. **Tags** tab: leave empty, unless the customer has a tagging rule. Many firms enforce tags, so ask.
 5. Click **Review + create**, then **Create**.
@@ -20,7 +20,7 @@
 In the Azure Cloud Shell (the `>_` icon at the top of the portal) or any terminal with the Azure CLI:
 
 ```sh
-az group create --name rg-<yourname>-lab --location centralindia
+az group create --name rg-<you>-lab --location centralindia
 ```
 
 ## Notes
@@ -30,7 +30,7 @@ az group create --name rg-<yourname>-lab --location centralindia
 
 ## Check before moving on
 
-- [ ] `rg-<yourname>-lab` shows in **Resource groups**
+- [ ] `rg-<you>-lab` shows in **Resource groups**
 - [ ] I know which region I chose (write it down)
 
 Next: [3. Virtual network and subnets](03-virtual-network-and-subnets.md)

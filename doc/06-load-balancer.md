@@ -27,7 +27,7 @@ Check that guides 1 to 5 are done:
 
 - [ ] `vm1` and `vm2` are **Running**, in `vnet-lab`, in `subnet-web` (guides 3 and 4)
 - [ ] `http://<vm1-public-ip>/` shows **vm1**, and `http://<vm2-public-ip>/` shows **vm2** (guide 5)
-- [ ] The resource group is `rg-<yourname>-lab` (guide 2)
+- [ ] The resource group is `rg-<you>-lab` (guide 2)
 
 ---
 

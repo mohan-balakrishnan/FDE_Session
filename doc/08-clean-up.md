@@ -11,7 +11,7 @@ Because everything is in **one resource group**, you only need **one delete**.
 ## 7.1 Delete in the portal
 
 1. Search **Resource groups** and open it.
-2. Click your group, `rg-<yourname>-lab`.
+2. Click your group, `rg-<you>-lab`.
 3. Look at the list of resources once, to be sure it is the right group (network, two VMs, load balancer, public IPs, and BuildIQ if you deployed it).
 4. Click **Delete resource group**.
 5. Type the **group name** to confirm.
@@ -21,7 +21,7 @@ Because everything is in **one resource group**, you only need **one delete**.
 ## 7.2 Or delete with one command
 
 ```sh
-az group delete --name rg-<yourname>-lab --yes
+az group delete --name rg-<you>-lab --yes
 ```
 
 ## 7.3 Check it is gone

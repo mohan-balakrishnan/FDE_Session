@@ -17,13 +17,13 @@ This follows the 8 steps of every deployment in the session slides: **Plan, Reso
 
 ## Names and values used in every guide
 
-Replace `<yourname>` with your own name, in lowercase.
+Replace `<you>` with your own name, in lowercase.
 
 | Item | Value |
 | --- | --- |
 | Subscription | the one your trainer or customer gives you. Never your personal one for customer work |
 | Region | the one your trainer announces (the slides use **Central India**) |
-| Resource group | `rg-<yourname>-lab` |
+| Resource group | `rg-<you>-lab` |
 | Virtual network | `vnet-lab`, address space `10.0.0.0/16` |
 | Web subnet | `subnet-web`, `10.0.1.0/24` (the VMs go here) |
 | Data subnet | `subnet-data`, `10.0.2.0/24` (kept for a database later) |

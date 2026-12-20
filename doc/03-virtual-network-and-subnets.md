@@ -27,7 +27,7 @@ You do not need to do the maths. `/16` and `/24` only say how big.
 1. Search **Virtual networks** and open it, then click **Create**.
 2. **Basics** tab:
    - **Subscription:** the same as before.
-   - **Resource group:** `rg-<yourname>-lab`.
+   - **Resource group:** `rg-<you>-lab`.
    - **Virtual network name:** `vnet-lab`.
    - **Region:** the **same** region as the resource group.
 3. **Security** tab: leave everything off (Bastion, firewall, DDoS).

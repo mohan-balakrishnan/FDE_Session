@@ -18,7 +18,7 @@ Do the whole guide **once for `vm1`**, then repeat it for **`vm2`**. Only the na
 | Field | Value |
 | --- | --- |
 | Subscription | the one from guide 1 |
-| Resource group | `rg-<yourname>-lab` |
+| Resource group | `rg-<you>-lab` |
 | Virtual machine name | `vm1` (then `vm2`) |
 | Region | the **same** region as the network |
 | Availability options | No infrastructure redundancy required |
@@ -108,7 +108,7 @@ Prefer clicking? Use the Termius app. See the root `README.md`, section 1b.
 
 ## 4.9 Check the result
 
-The portal should show, in `rg-<yourname>-lab`:
+The portal should show, in `rg-<you>-lab`:
 
 | Resource | Type |
 | --- | --- |
