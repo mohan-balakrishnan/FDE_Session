@@ -1,0 +1,56 @@
+# ===== Never push these =====
+
+# Slide decks
+*.pptx
+*.ppt
+*.potx
+
+# SSH and private keys
+*.pem
+*.ppk
+*.key
+id_rsa
+id_ed25519
+
+# Settings: the .env.example and .env.local files ARE pushed (demo values only, safe for a POC).
+
+# Local MongoDB copy (database files and the mongod program)
+local-mongo/
+
+# ===== Build output and dependencies =====
+node_modules/
+dist/
+*.tsbuildinfo
+
+# ===== Logs, backups, temp =====
+*.log
+*.bak
+*.orig
+*.tmp
+
+# ===== Computer and editor files =====
+.DS_Store
+.vscode/
+.idea/
+.playwright-mcp/
+
+# Runtime / generated files (merged from the old BuildIQ .gitignore)
+BuildIQ/buildiq-app/backend/.rate-limit-store/
+BuildIQ/buildiq-app/backend/uploads/*
+!BuildIQ/buildiq-app/backend/uploads/.gitkeep
+coverage/
+test-results/
+playwright-report/
+.nyc_output
+.env.development*
+.env.test.local
+*.sqlite
+*.sqlite3
+*.db
+.claude/
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+*.mov

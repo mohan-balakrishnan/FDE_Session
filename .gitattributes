@@ -1,0 +1,3 @@
+# Keep shell scripts with Linux line endings, even when cloned or edited on Windows.
+# (A script with Windows line endings fails on the VM with "bad interpreter" or "\r: command not found".)
+*.sh text eol=lf
